@@ -14,5 +14,5 @@ While developing the code I've been battling some long term system problems, som
 The whole thing seems to be rather flaky at present. Each new challenge brings new problems, and often quite a lot of refactoring. I hope this is of some use to other developers who are starting out on the same journey of discovery.
 
 
-[Problems, Q&A summary](https://github.com/bobbingwide/react-SB/wiki/Problem,-Q-&-A,-summary)
+[Problems, Q&A summary](https://github.com/bobbingwide/react-SB/wiki/Problems,-Q-&-A,-summary)
 
