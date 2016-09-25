@@ -1,3 +1,5 @@
+How to stop http://gc.kis.scr.kaspersky-labs.com messages in the JavaScript console.
+
 ![](https://raw.githubusercontent.com/bobbingwide/react-SB/master/public/images/Kaspersky%20Network%20settings%20v17.0.0.611.jpg)
 
 If you search for `disable gc.kis.scr.kaspersky` you are most likely to find 
