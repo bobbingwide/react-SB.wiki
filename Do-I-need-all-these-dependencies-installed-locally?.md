@@ -41,3 +41,16 @@ Notes:
 - So I needed to add the libraries it needs: oauth-1.0a and qs.
 - And add some additional babel logic
 
+When trying to avoid including `webpack` in the `devDependencies` I got the following messages
+
+```
++-- UNMET PEER DEPENDENCY webpack@1 || ^2.1.0-beta
+
+npm WARN EPEERINVALID babel-loader@6.2.5 requires a peer of webpack@1 || ^2.1.0-beta but none was installed.
+npm WARN EPACKAGEJSON react-SB@0.0.0 No repository field.
+```
+
+Since Googling didn't yet offer the perfect solution I've chosen the pragmatic solution.
+
+
+
