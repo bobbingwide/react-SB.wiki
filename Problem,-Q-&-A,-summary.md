@@ -2,22 +2,25 @@
 
 Problem | Solution
 -------- | -------
-How to stop http://gc.kis.scr.kaspersky-labs.com messages in the JavaScript console | Upgrade Kaspersky and deselect the checkbox in Settings > Additional > Network > Traffic Processing
+How to stop http://gc.kis.scr.kaspersky-labs.com messages in the JavaScript console | [Upgrade Kaspersky and deselect the checkbox in Settings > Additional > Network > Traffic Processing](https://github.com/bobbingwide/react-SB/wiki/Upgrade-Kaspersky-to-disable-gc.kis.scr.kaspersky-JavaScript-injection)
+Download the React DevTools for a better development experience: https://fb.me/react-devtools |  
+How to stop webpack server | Use Ctrl+Break in Windows
 
-![](https://raw.githubusercontent.com/bobbingwide/react-SB/master/public/images/Kaspersky%20Network%20settings%20v17.0.0.611.jpg)
 
-If you search for `disable gc.kis.scr.kaspersky` you are most likely to find 
-http://superuser.com/questions/981959/how-to-disable-kaspersky-antivirus-javascript-injection.
-The first answer says "There is a setting to disable script injection in the newest Kaspersky version ( > 16.0.1 )
-".
 
-When I tried to update my Kaspersky Total Security using the Update menu item the version became/remained at 16.0.0.614 (g).
-I found I needed to download a new executable, from http://products.kaspersky-labs.com/english/homeuser/kav2016/kav16.0.1.445en-gb_full.exe
+### Node Package Manager ( npm ) messages
 
-When I installed it, I let it search for more recent updates. The version that was installed was 17.0.0.611.
-This had the **Inject script into web traffic to interact with web pages** checkbox. 
-Deselecting the checkbox prevented Kaspersky from injecting the Javascript that sent requests to http://gc.kis.scr.kaspersky-labs.com
+Problem | Solution
+------- | ---------------
+npm WARN deprecated minimatch@2.0.10 | No solution yet
+'NODE_ENV' is not recognized as an internal or external command, operable program or batch file. | Add "scripts" "windows": "set NODE_ENV=production&&webpack -p --progress --colors"
+How to stop webpack server | Use Ctrl+Break in Windows
 
+
+### ReactJS programming
+
+Problem | Solution
+-------- | --------
 
 
 
