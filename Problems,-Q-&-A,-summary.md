@@ -4,9 +4,6 @@ Problem | Solution
 -------- | -------
 How to stop http://gc.kis.scr.kaspersky-labs.com messages in the JavaScript console | [Upgrade Kaspersky and deselect the checkbox in Settings > Additional > Network > Traffic Processing](https://github.com/bobbingwide/react-SB/wiki/Upgrade-Kaspersky-to-disable-gc.kis.scr.kaspersky-JavaScript-injection)
 Download the React DevTools for a better development experience: https://fb.me/react-devtools |  
-How to stop webpack server | Use Ctrl+Break in Windows
-
-
 
 ### Node Package Manager ( npm ) messages
 
