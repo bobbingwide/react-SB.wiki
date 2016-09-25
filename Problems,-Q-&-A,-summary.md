@@ -21,6 +21,7 @@ How to stop webpack server | Use Ctrl+Break in Windows
 
 Problem | Solution
 -------- | --------
+[Pro React Hello World does not work](https://github.com/bobbingwide/react-SB/wiki/Pro-React-Hello-World-does-not-work) | Use latest version from https://github.com/pro-react/react-app-boilerplate 
 
 
 
