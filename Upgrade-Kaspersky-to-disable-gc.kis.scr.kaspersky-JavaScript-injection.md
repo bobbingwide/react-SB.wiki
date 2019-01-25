@@ -14,5 +14,9 @@ When I installed it, I let it search for more recent updates. The version that w
 This had the **Inject script into web traffic to interact with web pages** checkbox. 
 Deselecting the checkbox prevented Kaspersky from injecting the Javascript that sent requests to http://gc.kis.scr.kaspersky-labs.com
 
+Jan 2019. I’ve got a new PC and new version of Kaspersky. And it’s reared its ugly head again. Deselecting the checkbox has been unsuccessful so far.
+Note: it’s a new URL. Gc.kis.v2.whatever or some variation.
+
+
 
 
